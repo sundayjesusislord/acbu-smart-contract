@@ -19,6 +19,8 @@ from pathlib import Path
 from typing import Iterable
 
 
+import utils.transport
+import utils.session
 WORKSPACE_ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_FILE = WORKSPACE_ROOT / "docs" / "ERROR_CODES.md"
 
